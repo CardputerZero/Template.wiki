@@ -898,7 +898,7 @@ Schematic page 9 shows the TCA8418 keyboard matrix at I2C address `0x34`; `G27_K
 
 - Keyboard matrix and indicator LEDs
 
-![keyboard](assets/schematic/[cardputerzero-09.jpg](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1243/C154-CardputerZERO_SCH_V0.6.1_20260702_page_08.png))
+![keyboard](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1243/C154-CardputerZERO_SCH_V0.6.1_20260702_page_08.png)
 
 - List all input devices
 
